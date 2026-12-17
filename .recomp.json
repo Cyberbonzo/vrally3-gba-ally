@@ -1,0 +1,31 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "V-Rally 3",
+  "system": "GBA",
+  "type": "recomp",
+  "project": "V-Rally 3 GBA for ROG Ally",
+  "status": "in-progress",
+  "targets": [
+    "Linux"
+  ],
+  "original": {
+    "region": "USA",
+    "serial": "AVRE",
+    "sha1": "00a44c715aadd4ad3674f8d108271cdcb791cc16"
+  },
+  "toolchain": "GBA-Recomp",
+  "approach": "Compiles ARM code and overlays for Linux x86-64 with interpreter fallback and a custom 16:9 V3D renderer.",
+  "maintainers": [
+    {
+      "name": "Cyberbonzo",
+      "link": "https://github.com/Cyberbonzo"
+    }
+  ],
+  "links": [
+    {
+      "label": "gba-recomp",
+      "url": "https://github.com/JRickey/gba-recomp"
+    }
+  ],
+  "notes": "The terrain and 3D objects render at 1920 × 1080. Sprites, menus and HUD artwork retain the resolution of the US cartridge."
+}
